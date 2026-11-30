@@ -93,7 +93,7 @@ The pronunciation spelling ("respelling") is written for the **learner's languag
 
 ### Rules
 
-- **Text mode only**, in brackets after the phrase. In voice, just say the phrase.
+- **Text mode only**, in brackets after the phrase. In voice, just say the phrase; never say the respelling aloud (not "bwon-JOR-noh").
 - **Syllables** separated by hyphens; the **stressed syllable in CAPITALS** (for languages with stress).
 - **Use the learner's alphabet and spelling habits.** If the learner's language doesn't use the Latin alphabet, write the respelling in their script.
 - **Keep it consistent within a course:** once you've respelled a sound one way, keep doing it that way. Put any unusual choice (e.g. how you write a rolled r or a throat sound) in one short note the first time.
