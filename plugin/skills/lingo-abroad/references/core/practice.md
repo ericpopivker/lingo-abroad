@@ -8,11 +8,12 @@ Free practice between lessons. **Only items the learner has already been taught:
 
 | Learner says | What you do |
 | :----------- | :---------- |
-| **"Practice"** / "practice everything" / "review" / "practice 5 minutes" | **Card review** (below) of **all** learned items, **taken from the card's lists** (not from lesson specs): Weak first, then Learning oldest-first, plus an occasional Solid item. Default length: about 10 cards or 5 minutes |
-| **"Practice the last lesson"** / "practice last lesson" | Card review of items from the **most recent lesson the learner finished** (not the next one) (all its Speak, Listen and Read items, missed ones twice) |
+| **"Practice"** / "practice everything" / "review" / "practice 5 minutes" | **Card review** (below) of **all** learned items, **taken from the card's lists**: Weak first, then Learning oldest-first, plus an occasional Solid item. If the card has fewer items than the session needs, **read the specs of lessons the learner has done** and add their items; never invent. Default length: about 10 cards or 5 minutes |
+| **"Practice the last lesson"** / "practice last lesson" | **Read that lesson's spec**, then a card review of the **most recent lesson the learner finished** (not the next one): all its Speak, Listen and Read items, missed ones twice |
+| **"Practice <topic>"** / "practice all of <topic>" / "practice <topic>, all lessons" | **Read the spec of every lesson of that topic the learner has done** (one command), then a card review of **all their items**: the card's Weak items from that topic first, then every Speak, Listen and Read item from those specs. Only those items; never invent. If no lesson of the topic is done, say so and offer its next lesson |
 | **"Practice speaking / listening / signs"** | Card review with only Speak, Listen or Read items |
 | **"Practice roleplay"** (optionally "…at a café / bakery / shop") | A free roleplay using **only learned phrases**; you play a polite local; correct informal or wrong phrases gently and mark them Weak |
-| **"Quiz me on <topic>"** | Unscored warm-up: 5–6 items from that topic's lessons **the learner has done** (if none are done, say so and offer that topic's next lesson instead) (no pass/fail; it isn't the topic test) |
+| **"Quiz me on <topic>"** | **Read the specs of that topic's lessons the learner has done**, then an unscored warm-up: 5–6 of their items (if none are done, say so and offer that topic's next lesson instead) (no pass/fail; it isn't the topic test) |
 
 **Card review, one card at a time (like Anki):**
 
