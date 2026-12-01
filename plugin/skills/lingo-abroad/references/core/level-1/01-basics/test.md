@@ -1,6 +1,6 @@
 # Level 1 · Basics · Topic Test (shared spec)
 
-About 7 minutes. **10 items, one at a time, no hints.** The learner answers; reply only "Okay." or "Got it." and ask the next one: **no praise or corrections until the end.** Then the roleplay.
+About 7 minutes. **10 items, one at a time, no hints.** The learner answers; reply only with a neutral word ("Okay.", "Got it." or similar) and ask the next one: **no praise or corrections until the end.** Then the roleplay.
 
 **Pass = at least 8/10 right AND the scene (all but one turn on your own, every reply polite).** Accept small typos and missing accents in text; don't grade pronunciation. An informal form in the roleplay fails the roleplay part.
 

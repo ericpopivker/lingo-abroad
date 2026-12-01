@@ -1,6 +1,6 @@
 # Level 1 · Final Test (shared spec)
 
-About 12 minutes, or two halves of about 6. **Available once all six topic tests are passed** (if one isn't, say which and offer it instead). Follow `references/core/tests.md`: announce the whole test first, signpost every question ("Question 3 of 15"), **no feedback during the test** (after each answer only "Okay." or "Got it."), then the roleplay, then one review at the end.
+About 12 minutes, or two halves of about 6. **Available once all six topic tests are passed** (if one isn't, say which and offer it instead). Follow `references/core/tests.md`: announce the whole test first, signpost every question ("Question 3 of 15"), **no feedback during the test** (after each answer only a neutral word: "Okay.", "Got it." or similar), then the roleplay, then one review at the end.
 
 **Announce:** "Level 1 final test: 15 questions from all six topics, then one longer scene, a day in <city>. To pass, get 12 right and make it through the day without help. We can do it in two halves if you like."
 

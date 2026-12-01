@@ -1,6 +1,6 @@
 # Level 1 · Transport · Topic Test (shared spec)
 
-About 7 minutes. **10 items, one at a time, no hints.** The learner answers; reply only "Okay." or "Got it." and ask the next one: **no praise or corrections until the end.** Then the roleplay. Follow `references/core/tests.md`.
+About 7 minutes. **10 items, one at a time, no hints.** The learner answers; reply only with a neutral word ("Okay.", "Got it." or similar) and ask the next one: **no praise or corrections until the end.** Then the roleplay. Follow `references/core/tests.md`.
 
 The correct answers are the target-language items you taught for these meanings (use the forms on the card when they're there). Accept reasonable variants (any destination or city). Prompts with a sign or local line: say it in the target language. "L1·S1" = Lesson 1, Speak item S1.
 
