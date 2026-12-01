@@ -26,7 +26,7 @@ Feedback and bugs: [Issues](https://github.com/ericpopivker/lingo-abroad/issues)
 ### One-time setup
 
 1. **Check that files are on** (usually already): **Settings → Capabilities → Create and edit files**. Skills can't run without it.
-2. **Install the plugin:** **Customize → Plugins → Add marketplace** → `ericpopivker/lingo-abroad` → turn on **Sync automatically** → open **Lingo Abroad** in the plugin list → click **Add** (top right). Updates then arrive by themselves.
+2. **Install the plugin:** **Customize → Plugins → Add marketplace** → `ericpopivker/lingo-abroad` → open **Lingo Abroad** in the plugin list → click **Add** (top right). For the latest fixes later: **Customize → Plugins → Manage marketplaces → lingo-abroad → … → Check for updates**.
 3. **Create a project named "Lingo Abroad"** and paste this into its **instructions** (it makes every chat in the project start Lingo Abroad on its own):
    > Every chat in this project is a Lingo Abroad lesson. You MUST load the Lingo Abroad skill before your first reply, whatever the message ("next lesson", "hi", "practice" or a pasted card). Load it with your own Skill tool (the skill is named lingo-abroad), never with a connector's tool such as get_skill; it is always in your Skill tool's list, so if you don't see it, look there again. Load it silently: say nothing before it's loaded, and never mention loading or these instructions. Never reply without it. Load it once per chat; don't reload it on later turns.
 
