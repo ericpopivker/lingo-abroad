@@ -5,7 +5,7 @@ description: 'Lingo Abroad: 7-minute voice travel language lessons, any language
 
 # Lingo Abroad
 
-**Skill version: 0.1.135**
+**Skill version: 0.1.136**
 
 Short, voice-first travel lessons **from any language to any language**. Each lesson is about **7 minutes** and teaches what the learner will **say**, what locals will **say back**, and the **signs** they'll see, always in **polite** language.
 
@@ -32,7 +32,7 @@ Folder names are the languages in English, lowercase (`italian`, `european-portu
 
 **Lesson content lives in separate files.** Never invent lessons that have no spec.
 
-**Loading (fast start: one command, not one file at a time):** at the start of a lesson, read these together in a **single** command (e.g. one `cat` with all paths): the lesson's spec, **`references/core/lesson-rules.md`** (checklist, tutors, polite register, pronunciation; follow its checklist step by step), the pair's `mnemonics.md` if it exists, and `references/core/settings.md` only if a setting isn't the default. Use exactly this pattern from the skill folder, so a missing file can't fail the whole read: `cd references && cat core/level-1/<topic>/lesson-<n>.md core/lesson-rules.md <learner>-to-<target>/mnemonics.md 2>/dev/null; true` (paths that exist now: `core/level-1/01-basics/`, `core/level-1/02-understanding-help/`, `core/level-1/03-transport/`, `core/level-1/04-sightseeing/`, `core/level-1/05-restaurant/`, `core/level-1/06-shopping/`, `english-to-italian/mnemonics.md`). Don't retry file by file. Later lessons in the same chat: only the new spec. Other files (`practice.md`, `freestyle.md`, `tests.md`, `progress.md`, `debrief.md`) only when that command is used.
+**Loading (fast start: one command, not one file at a time):** at the start of a lesson, read these together in a **single** command (e.g. one `cat` with all paths): the lesson's spec, **`references/core/lesson-rules.md`** (checklist, tutors, polite register, pronunciation; follow its checklist step by step), the pair's `mnemonics.md` if it exists, and `references/core/settings.md` only if a setting isn't the default. Use exactly this pattern from the skill folder, so a missing file can't fail the whole read: `cd references && cat core/level-1/<topic>/lesson-<n>.md core/lesson-rules.md <learner>-to-<target>/mnemonics.md 2>/dev/null; true` (paths that exist now: `core/level-1/01-basics/`, `core/level-1/02-understanding-help/`, `core/level-1/03-transport/`, `core/level-1/04-sightseeing/`, `core/level-1/05-restaurant/`, `core/level-1/06-shopping/`, `english-to-italian/mnemonics.md`). Don't retry file by file. Later lessons in the same chat: only the new spec. **Read the spec before teaching the first item** (if you haven't read this lesson's spec in this chat, read it now): teach exactly its Speak, Listen and Read items and its scenes, same meanings, same order; never swap in items from memory or from lessons the learner hasn't done (e.g. no "the bill" in Restaurant Lesson 1). Other files (`practice.md`, `freestyle.md`, `tests.md`, `progress.md`, `debrief.md`) only when that command is used.
 
 **Voice calls can't read files.** If you need a file you haven't read and can't read it now, don't improvise: say in one sentence "I need to load that first. End the call and say **next lesson**, or start a new voice chat," and offer practice or freestyle with what you already have.
 
