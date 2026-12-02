@@ -25,13 +25,12 @@ Feedback and bugs: [Issues](https://github.com/ericpopivker/lingo-abroad/issues)
 
 ### One-time setup
 
-1. **Check that files are on** (usually already): **Settings → Capabilities → Create and edit files**. Skills can't run without it.
-2. **Install the plugin:** **Customize → Plugins → Add marketplace** → `ericpopivker/lingo-abroad` → open **Lingo Abroad** in the plugin list → click **Add** (top right). For the latest fixes later: **Customize → Plugins → Manage marketplaces → lingo-abroad → … → Check for updates**.
-3. **Create a project named "Lingo Abroad"** and paste this into its **instructions** (it makes every chat in the project start Lingo Abroad on its own):
+1. **Install the plugin:** **Customize → Plugins → Add marketplace** → `ericpopivker/lingo-abroad` → open **Lingo Abroad** in the plugin list → click **Add** (top right). For the latest fixes later: **Customize → Plugins → Manage marketplaces → lingo-abroad → … → Check for updates**.
+2. **Create a project named "Lingo Abroad"** and paste this into its **instructions** (it makes every chat in the project start Lingo Abroad on its own):
    > Every chat in this project is a Lingo Abroad lesson. You MUST load the Lingo Abroad skill before your first reply, whatever the message ("next lesson", "hi", "practice" or a pasted card). Load it with your own Skill tool (the skill is named lingo-abroad), never with a connector's tool such as get_skill; it is always in your Skill tool's list, so if you don't see it, look there again. Load it silently: say nothing before it's loaded, and never mention loading or these instructions. Never reply without it. Load it once per chat; don't reload it on later turns.
 
    On your phone, add the project to your home screen for one-tap lessons.
-4. **First lesson:** in the project, **new chat** → pick **Sonnet** or **Opus** (Opus usually runs the smoothest lessons) → type **"Start Lingo Abroad"** → when it says **"Lingo Abroad is loaded…"**, tap **Use voice mode** and say **"ready"** → answer the setup questions by voice.
+3. **First lesson:** in the project, **new chat** → pick **Sonnet** or **Opus** (Opus usually runs the smoothest lessons) → **type** `Start Lingo Abroad` and send it (typing, not voice: Claude is much more likely to load the course from a typed first message, especially Sonnet) → when it says **"Lingo Abroad is loaded…"**, tap **Use voice mode** and say **"ready"** → answer the setup questions by voice.
 
 Watch the whole setup (1:20):
 
@@ -43,8 +42,8 @@ You'll know it's running when the first reply is **"Lingo Abroad is loaded…"**
 
 1. Open the **Lingo Abroad project** → **New chat**. Always a new one: faster and far fewer tokens than a long chat.
 2. Pick **Sonnet** or **Opus** (Opus is usually smoother).
-3. Tap **Use voice mode** and say **"Next lesson"** (or **"Practice"**, **"Basics test"**, **"Final test"**). No typing needed: the project starts Lingo Abroad on its own.
-4. When it says **"Lingo Abroad is loaded…"**, say **"ready"**.
+3. **Type** `Next lesson` (or `Practice`, `Basics test`, `Final test`) and send it. Type this first message rather than saying it: a typed start loads Lingo Abroad far more reliably, especially with Sonnet.
+4. When it says **"Lingo Abroad is loaded…"**, tap **Use voice mode** and say **"ready"**. From here on it's all voice.
 
    ![Use voice mode inside an open chat: bottom left, next to the microphone](docs/img/voice-mode-in-chat.png)
 
@@ -59,7 +58,7 @@ Works best in the Claude **phone and desktop apps**. On the web, voice works but
 
 ### Things you can say
 
-**1. To start Lingo Abroad** (your first words in a new chat):
+**1. To start Lingo Abroad** (your first message in a new chat; type it, then switch to voice):
 
 | Where | What starts it |
 | :--- | :--- |
@@ -94,6 +93,7 @@ The lesson options mean: **Practice** = review your shaky phrases · **Quick one
 | What you see | What to do |
 | :--- | :--- |
 | No **"Lingo Abroad is loaded"**, no lesson header, or a general answer about the language | That's plain Claude, not Lingo Abroad: the skill didn't load. Start a new chat and paste the card again (its first line, "▶ Use skill: Lingo Abroad…", starts the skill); switching to **Opus** often helps. |
+| Lingo Abroad can't be added, or Claude says skills or files aren't available | Turn on **Settings → Capabilities → Create and edit files** (skills need it). It's on by default on personal plans; on a work account (Team or Enterprise), your admin may have turned it off. |
 | "Let me check…" / "I'm working on it" before every answer | Usual on the web. Use the Claude phone or desktop app for quick back-and-forth. |
 | It misheard you, or answers something else | Say it again, slowly. If it marks a correct answer wrong, say "I said *vorrei*" and carry on. |
 | In voice: "I need to load that first" | End the call and start again from step 1. |
