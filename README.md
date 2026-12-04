@@ -6,6 +6,10 @@
 
 **🎧 Voice-first:** made for speaking and listening, not reading. Put in your earbuds, tap voice, and talk; the lesson talks back.
 
+https://github.com/user-attachments/assets/797ad4c5-1279-4d33-865e-f168139b2a7c
+
+**A real lesson (1:35):** unscripted, in Claude voice mode; both voices are real and the text on screen is the live transcript. Also on [YouTube](https://youtu.be/4nyG9Uu8tiQ).
+
 Lingo Abroad is a travel language course that runs as a **Claude skill**: no app to install, no account, no tracking. Any language to any language. Level 1 (survival for a first trip) has six topics: Basics, Understanding & Getting Help, Transport, Sightseeing, Restaurant and Shopping, 3 lessons and a test each. **[See what you'll learn →](COURSE.md)**
 
 **Who it's for:** say you're heading to Italy in two weeks. You'd like to get by in Italian, but you don't want a gamified language app or a six-month course: just the phrases you'll actually need, a few minutes a day, in your earbuds. Lingo Abroad gives you a voice tutor who teaches you to order, ask for directions and catch what locals say back, then roleplays the waiter or the taxi driver so you can practice. **You choose the tutor:** laid-back like a friend who lives there, strict like a teacher before an exam, playful, a surprise each day, or your own character ("Nonna Rosa from Naples, strict but warm"). Lessons can be 5, 7 or 10 minutes, heavier on drills or on conversation: just say **"settings"**.
