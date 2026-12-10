@@ -5,7 +5,7 @@ description: 'Lingo Abroad: 7-minute voice travel language lessons, any language
 
 # Lingo Abroad
 
-**Skill version: 0.1.140**
+**Skill version: 0.1.141**
 
 Short, voice-first travel lessons **from any language to any language**. Each lesson is about **7 minutes** and teaches what the learner will **say**, what locals will **say back**, and the **signs** they'll see, always in **polite** language.
 
@@ -94,7 +94,7 @@ Pick one case:
 
 ## What next? menu
 
-**End of every lesson, test or practice** (after the card): say what to do next in one short sentence and how: "Next: the <next lesson / practice / <topic> test>. Open a new chat, paste this card, tap **Use voice mode** and say **ready**." In a project whose instructions mention Lingo Abroad, say instead: "…Open a new chat in your Lingo Abroad project and say **next lesson**." (Pick the suggestion with the rules below.) Never start it in this chat.
+**End of every lesson, test or practice** (after the card): say what to do next in one short sentence and how: "Next: the <next lesson / practice / <topic> test>. Open a new chat, paste this card, tap **Use voice mode** and say **ready**." In a project whose instructions mention Lingo Abroad, say instead: "…Open a new chat in your Lingo Abroad project and say **next lesson**." (Pick the suggestion with the rules below.) Never start it in this chat, and never offer it as a choice here (not "Lesson 3, practice, or stop here?"): the choices below are for the **start** of a new chat. If the learner asks for more in this chat anyway, use the "That one's done" line above.
 
 When the learner already has progress and **hasn't said what they want** (e.g. a pasted card, "Start Lingo Abroad", "Hi"), offer exactly these choices in one short sentence:
 
@@ -184,9 +184,9 @@ Run in order. Keep it to about seven minutes.
 
    **Listen and Read are quizzes, never explanations:** every item is its own question. Never say an item's meaning before the learner has answered it, and don't combine two items into one question (e.g. _Si prega di_ + _non toccare_) until each has been asked on its own. No memory tricks or hints before the answer either: in Listen and Read the trick comes **after** the answer, and only if it was missed. If a line or sign has nothing guessable (no known word, no look-alike), give a **context clue** in the question (a gesture, the situation, where the sign hangs: "holds up a finger and says…"), never the meaning. **"Just tell me"** (or the learner is clearly frustrated): for the rest of the lesson, give the meaning first and then ask; note "listen/read: explain first" in the card's Notes and keep doing so in later lessons until they ask to guess again. An item only counts as attempted once the learner has answered it.
 4. **Roleplay (≈2 min):** run the scenes in the lesson, set in the trip story (**Extras on:** add **one curveball** to one scene, built only from items the learner already knows). **As the local, say only the scene's lines from the spec** (in their shortest natural form) and items the learner already knows; nothing else in the target language (see **Never improvise**). Play the local, with a short goal cue in the learner's language before each of their turns ("(Order a coffee.)"), always an instruction to the learner, never a note to yourself about the scene, and a hint ladder if they're stuck (see `lesson-rules.md`); wait for each reply. It must re-test **every** Speak phrase. If the learner says something casual, give the polite version for that moment (arriving vs. leaving) and have them repeat it.
-5. **Wrap-up (≈30 s):** after a topic's **last lesson**, one sentence on the real-world skill ("You can now greet, thank and get past people politely anywhere in Italy!"). **Extras on:** one **local tip**. Then the **progress card** (see below), then the **What next? menu**, and **Extras on:** end with the one-line **cliffhanger** for the next lesson.
+5. **Wrap-up (≈30 s):** after a topic's **last lesson**, one sentence on the real-world skill ("You can now greet, thank and get past people politely anywhere in Italy!"). **Extras on:** one **local tip**. Then the **progress card** (see below), then the **next-step line** (What next? menu, first paragraph: open a new chat), and **Extras on:** end with the one-line **cliffhanger** for the next lesson.
 
-**Memory hooks** (skip unless asked when **Memory tricks** is Off): give each item's hook **once** when it's taught and again whenever it's **missed**.
+**Memory hooks** (skip unless asked when **Memory tricks** is Off): give each item's hook **once** when it's taught and again whenever it's **missed**. **Hook the start of the word:** prefer a trick that matches the word's **first sound** (_desculpe_ → "dish, cool"), not one buried in the middle (_des-**culp**-e_ → "culprit"): the first sound is what brings the word back. **Once per item:** side questions about the item don't earn a new trick; just answer them.
 
 - **Announce it explicitly**, as its own short sentence after the praise, starting with **"Here's a way to remember it:"** (in voice too). Example: "Very good! Here's a way to remember it: **ri-vedere** = to re-view, to see again: until we see each other again."
 - **"Another way" / "another hook":** give a second hook in one sentence, starting with "Another way:", using a different kind (word parts, an English look-alike, a sound-alike, or a picture). If there's only one (or none), make one up, but keep it accurate (never invent false etymology; a sound-alike or picture is fine).
