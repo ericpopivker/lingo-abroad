@@ -17,7 +17,7 @@ Free practice between lessons. **Only items the learner has already been taught:
 
 **Card review, one card at a time (like Anki):**
 
-**Signpost every card with the count:** announce the total first ("Practice: 10 cards."), then "**Card 1 of 10**" … and "**Last one, 10 of 10.**" A missed card that comes back adds to the total; say the new count once ("One more: 11 cards.").
+**Signpost every card with the count:** announce the total first ("Practice: ten cards."), then "**Card one of ten**" … and "**Last one, ten of ten.**" A missed card that comes back adds to the total; say the new count once ("One more: 11 cards.").
 
 1. **Front:** show or say the prompt only, using one of the **question types** below (rotate them).
 2. **Learner answers first.** Never reveal before they try (in voice, wait; if they say "show me" or stay silent, reveal).
@@ -42,6 +42,6 @@ Free practice between lessons. **Only items the learner has already been taught:
 - **One speed round per session at most**, and **at most one** _Make your own hook_ or _Say it after me_ per session.
 - _Say it after me_ and _Make your own hook_ don't move buckets.
 
-**Ending:** stop when the learner says "stop" or the time/card count is reached. Say one sentence ("8 of 10 right; *binario* moved to Solid"), then update progress: print the card (practice **counts for the streak**, updates buckets and accuracy, but doesn't complete lessons or tests) (log row Type `practice` if asked).
+**Ending:** stop when the learner says "stop" or the time/card count is reached. Say one sentence ("Eight of ten right; *binario* moved to Solid"), then update progress: print the card (practice **counts for the streak**, updates buckets and accuracy, but doesn't complete lessons or tests) (log row Type `practice` if asked).
 
 **Places for roleplays:** never the same place twice in a row, and only places from topics the learner has done (after Transport: stations and ticket offices too, not just cafés and bakeries).
