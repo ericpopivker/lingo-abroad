@@ -100,7 +100,7 @@ The lesson options mean: **Practice** = review your shaky phrases · **Quick one
 | Lingo Abroad can't be added, or Claude says skills or files aren't available | Turn on **Settings → Capabilities → Create and edit files** (skills need it). It's on by default on personal plans; on a work account (Team or Enterprise), your admin may have turned it off. |
 | "Let me check…" / "I'm working on it" before every answer | Usual on the web. Use the Claude phone or desktop app for quick back-and-forth. |
 | It misheard you, or answers something else | Say it again, slowly. If it marks a correct answer wrong, say "I said *vorrei*" and carry on. |
-| Phrases don't sound native (an English accent) | In voice settings (during a call, settings button at the bottom left), keep speed on **Normal** (Slow makes it worse; say **"slower"** in the lesson instead) and try another voice: in our Russian tests **Airy** sounded best. |
+| Phrases don't sound native (an English accent) | In voice settings (during a call, settings button at the bottom left), keep speed on **Normal** (Slow makes it worse; say **"slower"** in the lesson instead) and try another voice: in our Russian tests **Airy** sounded best. For **European Portuguese**, set **Spoken language** to **Portuguese (Portugal)** (with English it sounds Brazilian); explanations stay in English, slightly accented. Switch it back after the lesson. |
 | In voice: "I need to load that first" | End the call and start again from step 1. |
 | Lost your latest card | Start a new chat, type **"Lingo Abroad"** and say where you are: **"I finished Transport lesson 1, 7 of 18 lessons."** |
 | Not sure you have the latest version | Say **"Lingo, version"**: it answers "Lingo Abroad, version x.y.z". |
