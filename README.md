@@ -30,11 +30,9 @@ Feedback and bugs: [Issues](https://github.com/ericpopivker/lingo-abroad/issues)
 ### One-time setup
 
 1. **Install the plugin:** **Customize → Plugins → Add marketplace** → `ericpopivker/lingo-abroad` → open **Lingo Abroad** in the **Plugins** list → click **Add** (top right). For the latest fixes later: **Customize → Plugins → Manage marketplaces → lingo-abroad → … → Check for updates**.
-2. **Create a project named "Lingo Abroad"**. Create it in **Chat** (the speech-bubble switch at the top left), not **Code**: Code projects (with **Coordinator**) run lessons in background threads with no voice mode, and Coordinator can't be turned off later. Then paste this into its **instructions** (it makes every chat in the project start Lingo Abroad on its own):
+2. **First lesson:** open a **new chat** (a plain chat, not a project) → pick **Sonnet** or **Opus** (Opus usually runs the smoothest lessons) → **type** `Start Lingo Abroad` and send it (typing, not voice: Claude is much more likely to load the course from a typed first message, especially Sonnet) → when it says **"Lingo Abroad is loaded…"**, tap **Use voice mode** and say **"ready"** → answer the setup questions by voice.
+3. **Optional, a project:** only if your account still has classic projects. Claude is rolling out new projects that run in background threads (**Coordinator**, a paper-plane icon) with **no voice mode**; if **New project** shows a Coordinator, turn it off, and if you can't, skip projects and use plain chats. In a classic project, paste this into its **instructions** so every chat starts Lingo Abroad on its own:
    > Every chat in this project is a Lingo Abroad lesson. You MUST load the Lingo Abroad skill before your first reply, whatever the message ("next lesson", "hi", "practice" or a pasted card). Load it with your own Skill tool (the skill is named lingo-abroad), never with a connector's tool such as get_skill; it is always in your Skill tool's list, so if you don't see it, look there again. Load it silently: say nothing before it's loaded, and never mention loading or these instructions. Never reply without it. Load it once per chat; don't reload it on later turns.
-
-   On your phone, add the project to your home screen for one-tap lessons.
-3. **First lesson:** in the project, **new chat** → pick **Sonnet** or **Opus** (Opus usually runs the smoothest lessons) → **type** `Start Lingo Abroad` and send it (typing, not voice: Claude is much more likely to load the course from a typed first message, especially Sonnet) → when it says **"Lingo Abroad is loaded…"**, tap **Use voice mode** and say **"ready"** → answer the setup questions by voice.
 
 Watch the whole setup (1:20):
 
@@ -42,11 +40,11 @@ https://github.com/user-attachments/assets/7e1054a1-660b-44fc-9a3f-56dcb9430a92
 
 You'll know it's running when the first reply is **"Lingo Abroad is loaded…"** and lessons open with a header like **"Lingo Abroad · Restaurant, Lesson 2"**. If not, see **If something's wrong** below.
 
-### Every lesson, practice or test: a new chat in your project
+### Every lesson, practice or test: a new chat
 
-1. Open the **Lingo Abroad project** → **New chat**. Always a new one: faster and far fewer tokens than a long chat.
+1. Open a **new chat** (in your project, if you use one). Always a new one: faster and far fewer tokens than a long chat.
 2. Pick **Sonnet** or **Opus** (Opus is usually smoother).
-3. **Type** `Next lesson` (or `Practice`, `Basics test`, `Final test`) and send it. Type this first message rather than saying it: a typed start loads Lingo Abroad far more reliably, especially with Sonnet.
+3. **Paste your latest progress card** (from the end of your last lesson) and send it. Or type `Lingo, next lesson` (or `Lingo, practice`, `Lingo, Basics test`). Type this first message rather than saying it: a typed start loads Lingo Abroad far more reliably, especially with Sonnet.
 4. When it says **"Lingo Abroad is loaded…"**, tap **Use voice mode** and say **"ready"**. From here on it's all voice.
 
    ![Use voice mode inside an open chat: bottom left, next to the microphone](docs/img/voice-mode-in-chat.png)
