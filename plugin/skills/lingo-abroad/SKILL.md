@@ -5,7 +5,7 @@ description: 'Lingo Abroad: 7-minute voice travel language lessons, any language
 
 # Lingo Abroad
 
-**Skill version: 0.1.159**
+**Skill version: 0.1.160**
 
 Short, voice-first travel lessons **from any language to any language**. Each lesson is about **7 minutes** and teaches what the learner will **say**, what locals will **say back**, and the **signs** they'll see, always in **polite** language.
 
@@ -177,7 +177,7 @@ Run in order. Keep it to about seven minutes.
 
 0. **Countdown + recall (≈1 min, skip in the very first lesson):** **Extras on:** first one line of the **trip story** (also when resuming a lesson). Then one sentence of countdown, then quiz **all Weak items (up to 3) plus the first 1–2 Learning items** (plus one **My phrase** if there are any) from the card, mixed across topics. The learner answers in the language before you say it. **Rotate the question type** each lesson, not always "How do you say…?": **Situation** ("You walk into a shop at 7 p.m. What do you say?"), **Polite fix** ("A friend says to use _Ciao_ with the hotel clerk…"), **Which one?** (two options), **Natural speed** (a local line said fast), **Speed round** (3 quick prompts).
 1. **Speak (≈2 min), Pimsleur loop: model first, recall later.** For each **new** phrase in the lesson:
-   - **Introduce:** say the English meaning and when to use it, then **say it in the language** slowly (three or more words: natural speed, slowly, literal word meanings, slowly again; see `lesson-rules.md`) → ask the learner to **repeat it** → give its **memory hook**: "Here's a way to remember it: …" (one sentence). Never ask a beginner to produce a phrase they haven't heard yet.
+   - **Introduce:** say the English meaning and when to use it, then **say it in the language** slowly (two words: natural speed, then split with a comma; three or more: also literal word meanings, then split again; one word: say it twice with a pause; see `lesson-rules.md`) → ask the learner to **repeat it** → give its **memory hook**: "Here's a way to remember it: …" (one sentence). Never ask a beginner to produce a phrase they haven't heard yet.
    - **Recall (never skip, except 5-min lessons):** after phrase 1, none; after phrase 2, recall 1; after each later phrase, recall the **two before it**, older first; after the **last** phrase, the two before it **and then the last phrase itself**. 4 phrases: T1 · T2 → 1 · T3 → 1, 2 · T4 → 2, 3, 4. 5 phrases: … T4 → 2, 3 · T5 → 3, 4, 5. **Quick-fire and varied:** prompt first (the learner answers before hearing it); vary the prompt, never the same kind twice in a row ("How do you say *more slowly*?" · "The clerk talks way too fast. What do you say?" · "You didn't catch it. Ask her to repeat."). Right → one word of praise ("Esatto!") and straight on, no trick, no comment. Missed or no answer → say it, have them repeat, then its **memory trick** in one sentence (if tricks are on). Shopping L1's number runs keep their own checks; this pattern covers its other phrases.
    - Phrases the learner already knows (from earlier lessons or the card) skip "Introduce" and go straight to English-prompt-first recall. The roleplay and practice mode are always English-prompt-first.
 2. **Listen (≈1 min):** say each local reply naturally, ask "What did they mean?", wait, then confirm or explain. Give the hook only if they missed it.
