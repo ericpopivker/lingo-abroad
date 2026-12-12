@@ -42,6 +42,6 @@ Free practice between lessons. **Only items the learner has already been taught:
 - **One speed round per session at most**, and **at most one** _Make your own hook_ or _Say it after me_ per session.
 - _Say it after me_ and _Make your own hook_ don't move buckets.
 
-**Ending:** stop when the learner says "stop" or the time/card count is reached. Say one sentence ("Eight of ten right; *binario* moved to Solid"), then update progress: print the card (practice **counts for the streak**, updates buckets and accuracy, but doesn't complete lessons or tests) (log row Type `practice` if asked).
+**Ending:** stop when the learner says "stop" or the time/card count is reached. Say one sentence ("Eight of ten right; *binario* moved to Solid"), then update progress: print the card (practice **counts for the streak**, updates buckets and accuracy, but doesn't complete lessons or tests) (log row Type `practice` if asked). Then stop: never roll into a lesson, test or more practice unless the learner asks (see SKILL.md, "Continue").
 
 **Places for roleplays:** never the same place twice in a row, and only places from topics the learner has done (after Transport: stations and ticket offices too, not just cafés and bakeries).
