@@ -17,7 +17,7 @@ This spec lists **meanings**, not words. Write each item in the target language 
 | # | Meaning | Situation |
 | :- | :------ | :-------- |
 | L1 | "You say '<word>'." | Answering S2 (e.g. "You say 'water'" in the language) |
-| L2 | "It means '<word>'." | Answering S3 |
+| L2 | "It means <a simpler word>." | Answering S3. The local explains in the target language with a simpler word the learner already knows (ideally from Basics), never with the same word and never in the learner's language (e.g. European Portuguese _Encerrado? Quer dizer fechado._, Closed? It means closed.) |
 | L3 | "No problem, I'll speak slowly." | Answering S1 |
 
 ## Read — what you'll see
@@ -33,6 +33,6 @@ This spec lists **meanings**, not words. Write each item in the target language 
 
 1. **At a kiosk:** "You want water but don't know the word. Vendor: greeting + 'What would you like?'" → learner: S2 (water). Vendor: L1 → learner: "This one, please" (Basics) or the new word + please.
 2. **A long chat:** the vendor starts a long, friendly chat about the weather, as if you were a local → learner: S1. Vendor: L3, then says the price slowly → learner: thank you.
-3. **A sign:** "Next door, a shop sign says <R2>." → learner asks the vendor: S3 about the word for "holidays". Vendor: L2.
+3. **A sign:** "Next door, a shop sign says <R2>." → learner asks the vendor: S3 about the sign's word for "closed" if it isn't the Basics word (Portuguese _encerrado_ → "Quer dizer fechado."); if it is the same word (Italian _chiuso_), about the word for "holidays", explained with a simple known word or a gesture (a wave towards the beach). Vendor: L2.
 
 **Next:** Understanding & Getting Help · Lesson 3 (getting help).

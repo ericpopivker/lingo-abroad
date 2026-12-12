@@ -5,7 +5,7 @@ description: 'Lingo Abroad: 7-minute voice travel language lessons, any language
 
 # Lingo Abroad
 
-**Skill version: 0.1.160**
+**Skill version: 0.1.161**
 
 Short, voice-first travel lessons **from any language to any language**. Each lesson is about **7 minutes** and teaches what the learner will **say**, what locals will **say back**, and the **signs** they'll see, always in **polite** language.
 
@@ -254,5 +254,5 @@ Notes: <one short note; learner's own memory hooks>
 - **Lessons and accuracy:** add this lesson's numbers to the old totals (simple addition). A **first guess at a brand-new Listen or Read item doesn't count** in accuracy (right → Learning, wrong → Weak as usual); from its second time on, every answer counts.
 - **Streak:** compare today with "last": same day → unchanged; the day before today → +1; older → reset to 1. Update "best" if beaten. If you don't know today's date, ask the learner.
 - **Buckets (list order only, no dates):** a new item answered right → end of **Learning** (**never Solid in the lesson it's taught**); missed → **Weak**. A Weak item answered right → end of Learning. A Learning item answered right in recall → **Solid**. Any miss → Weak. Anything reviewed moves to the end of its list.
-- **Cap (count before printing):** Weak **≤ 3** · Learning **≤ 8** · Solid **≤ 4** (15 total). Over a limit → drop the **oldest** in that bucket (a Weak overflow pushes its oldest into Learning). My phrases aren't counted. Dropped items come back in the topic's last lesson, the test and practice.
+- **Cap (count before printing):** Weak **≤ 3** · Learning **≤ 8** · Solid **≤ 4** (15 total). Over a limit, in this order: a Weak overflow pushes its oldest into Learning; a Learning overflow moves its **oldest item answered right** (this lesson or before) to Solid, never one taught or missed in this lesson; only a Solid overflow drops its oldest. **Never drop a phrase taught in this lesson**, and never delete a Weak or Learning item to make room. My phrases aren't counted. Dropped items come back in the topic's last lesson, the test and practice.
 - **Keep every line.** Never drop a line or an item by accident; rewrite the whole card each time. (Exception: drop an old `Habit:` line if a card still has one; it's no longer used.)
