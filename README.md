@@ -29,12 +29,12 @@ Feedback and bugs: [Issues](https://github.com/ericpopivker/lingo-abroad/issues)
 
 ### One-time setup
 
-1. **Install the plugin:** **Customize → Plugins → Add marketplace** → `ericpopivker/lingo-abroad` → open **Lingo Abroad** in the **Plugins** list → click **Add** (top right). For the latest fixes later: **Customize → Plugins → Manage marketplaces → lingo-abroad → … → Check for updates**.
+1. **Install the plugin:** open **[Lingo Abroad in the Claude directory](https://claude.ai/plugins/id/e3aec9ce-4444-479b-b851-5e62deb01ca2%40anthropic-plugin-directory)** and click **Add**. Directory updates arrive after a short automatic check. *Or, for the newest fixes first, install from GitHub:* **Customize → Plugins → Add marketplace** → `ericpopivker/lingo-abroad` → open **Lingo Abroad** in the **Plugins** list → click **Add** (top right); later: **Customize → Plugins → Manage marketplaces → lingo-abroad → … → Check for updates**.
 2. **First lesson:** open a **new chat** (a plain chat, not a project) → pick **Sonnet** or **Opus** (Opus usually runs the smoothest lessons) → **type** `Start Lingo Abroad` and send it (typing, not voice: Claude is much more likely to load the course from a typed first message, especially Sonnet) → when it says **"Lingo Abroad is loaded…"**, tap **Use voice mode** and say **"ready"** → answer the setup questions by voice.
 3. **Optional, a project:** only if your account still has classic projects. Claude is rolling out new projects that run in background threads (**Coordinator**, a paper-plane icon) with **no voice mode**; if **New project** shows a Coordinator, turn it off, and if you can't, skip projects and use plain chats. In a classic project, paste this into its **instructions** so every chat starts Lingo Abroad on its own:
    > Every chat in this project is a Lingo Abroad lesson. You MUST load the Lingo Abroad skill before your first reply, whatever the message ("next lesson", "hi", "practice" or a pasted card). Load it with your own Skill tool (the skill is named lingo-abroad), never with a connector's tool such as get_skill; it is always in your Skill tool's list, so if you don't see it, look there again. Load it silently: say nothing before it's loaded, and never mention loading or these instructions. Never reply without it. Load it once per chat; don't reload it on later turns.
 
-Watch the whole setup (1:20):
+Watch the whole setup (1:20; it shows the GitHub install, the rest is the same):
 
 https://github.com/user-attachments/assets/7e1054a1-660b-44fc-9a3f-56dcb9430a92
 
