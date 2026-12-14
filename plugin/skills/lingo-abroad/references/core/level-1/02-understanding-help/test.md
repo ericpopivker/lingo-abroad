@@ -16,7 +16,7 @@ The correct answers are the target-language items you taught for these meanings 
 | 6 | Listen | "You ask a question and hear [Pardon?]. What do they mean?" | Pardon? / What? |
 | 7 | Speak | "You're in a museum and need the restroom. Ask a guard." | L3·S2 (excuse me, where is the restroom?) |
 | 8 | Read | "A shop door says [Closed for holidays]. What does it mean?" | Closed for holidays |
-| 9 | Speak | "You're on the way to your hotel. Show your phone and say what you're looking for." | L3·S3 |
+| 9 | Speak | "You're on the way to your hotel and can't find it. Stop someone and say what you're looking for." | L3·S3 |
 | 10 | Listen | "You ask for help and hear [Of course. How can I help?]. What did they say?" | Of course, how can I help? |
 
 [Brackets] = say it in the target language, not in English.
