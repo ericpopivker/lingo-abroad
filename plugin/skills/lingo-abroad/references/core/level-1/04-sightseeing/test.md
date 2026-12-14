@@ -36,4 +36,4 @@ Pass the scene if **all but one turn** was said on the learner's own (no hint, n
 
 ## Result
 
-Say the score. On pass, add **"Sightseeing Passed ✓ <score>/10"** to the card's Tests line and name the skill ("You can now find your way, get into any museum and follow the rules inside, anywhere in <the country>!"). On fail, note which lesson had the most misses; next is a practice of the missed items, then the retake.
+Say the score. On pass, add **"Sightseeing Passed ✓ <score>/10"** to the card's Tests line and name the skill ("You can now find your way, get into any museum and follow the rules inside, anywhere in <the country>!"). On fail, say which lesson to redo (the one with the most missed items) and that retakes are always open.

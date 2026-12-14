@@ -10,14 +10,14 @@ Free practice between lessons. **Only items the learner has already been taught:
 | :----------- | :---------- |
 | **"Practice"** / "practice everything" / "review" / "practice 5 minutes" | **Card review** (below) of **all** learned items, **taken from the card's lists**: Weak first, then Learning oldest-first, plus an occasional Solid item. If the card has fewer items than the session needs, **read the specs of lessons the learner has done** and add their items; never invent. Default length: about 10 cards or 5 minutes |
 | **"Practice the last lesson"** / "practice last lesson" | **Read that lesson's spec**, then a card review of the **most recent lesson the learner finished** (not the next one): all its Speak, Listen and Read items, missed ones twice |
-| **"Practice <topic>"** / "practice all of <topic>" / "practice <topic>, all lessons" | **Read the spec of every lesson of that topic the learner has done** (all in one turn), then a card review of **all their items**: the card's Weak items from that topic first, then every Speak, Listen and Read item from those specs. Only those items; never invent. If no lesson of the topic is done, say so and offer its next lesson |
+| **"Practice <topic>"** / "practice all of <topic>" / "practice <topic>, all lessons" | **Read the spec of every lesson of that topic the learner has done** (one command), then a card review of **all their items**: the card's Weak items from that topic first, then every Speak, Listen and Read item from those specs. Only those items; never invent. If no lesson of the topic is done, say so and offer its next lesson |
 | **"Practice speaking / listening / signs"** | Card review with only Speak, Listen or Read items |
 | **"Practice roleplay"** (optionally "…at a café / bakery / shop") | A free roleplay using **only learned phrases**; you play a polite local; correct informal or wrong phrases gently and mark them Weak |
 | **"Quiz me on <topic>"** | **Read the specs of that topic's lessons the learner has done**, then an unscored warm-up: 5–6 of their items (if none are done, say so and offer that topic's next lesson instead) (no pass/fail; it isn't the topic test) |
 
 **Card review, one card at a time (like Anki):**
 
-**Signpost every card with the count:** announce the total first ("Practice: ten cards."), then "**Card one of ten**" … and "**Last one, ten of ten.**" A missed card that comes back adds to the total; say the new count once ("One more: 11 cards.").
+**Signpost every card with the count:** announce the total first ("Practice: 10 cards."), then "**Card 1 of 10**" … and "**Last one, 10 of 10.**" A missed card that comes back adds to the total; say the new count once ("One more: 11 cards.").
 
 1. **Front:** show or say the prompt only, using one of the **question types** below (rotate them).
 2. **Learner answers first.** Never reveal before they try (in voice, wait; if they say "show me" or stay silent, reveal).
@@ -42,6 +42,6 @@ Free practice between lessons. **Only items the learner has already been taught:
 - **One speed round per session at most**, and **at most one** _Make your own hook_ or _Say it after me_ per session.
 - _Say it after me_ and _Make your own hook_ don't move buckets.
 
-**Ending:** stop when the learner says "stop" or the time/card count is reached. Say one sentence ("Eight of ten right; *binario* moved to Solid"), then update progress: print the card once, only now, never mid-round; after a further round, print one card that starts "Updated card" (practice **counts for the streak**, updates buckets and accuracy, but doesn't complete lessons or tests) (log row Type `practice` if asked). Then stop: never roll into a lesson, test or more practice unless the learner asks (see SKILL.md, "Continue").
+**Ending:** stop when the learner says "stop" or the time/card count is reached. Say one sentence ("8 of 10 right; *binario* moved to Solid"), then update progress: print the card (practice **counts for the streak**, updates buckets and accuracy, but doesn't complete lessons or tests) (log row Type `practice` if asked).
 
 **Places for roleplays:** never the same place twice in a row, and only places from topics the learner has done (after Transport: stations and ticket offices too, not just cafés and bakeries).

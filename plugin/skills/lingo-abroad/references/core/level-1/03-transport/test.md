@@ -36,4 +36,4 @@ Pass the scene if **all but one turn** was said on the learner's own (no hint, n
 
 ## Result
 
-Say the score. On pass, add **"Transport Passed ✓ <score>/10"** to the card's Tests line and name the skill ("You can now take a taxi, a bus, the metro and the train anywhere in <the country>!"). On fail, note which lesson had the most misses; next is a practice of the missed items, then the retake.
+Say the score. On pass, add **"Transport Passed ✓ <score>/10"** to the card's Tests line and name the skill ("You can now take a taxi, a bus, the metro and the train anywhere in <the country>!"). On fail, say which lesson to redo and that retakes are always open.
