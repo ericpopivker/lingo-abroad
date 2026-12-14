@@ -34,10 +34,6 @@ Feedback and bugs: [Issues](https://github.com/ericpopivker/lingo-abroad/issues)
 3. **Optional, a project:** only if your account still has classic projects. Claude is rolling out new projects that run in background threads (**Coordinator**, a paper-plane icon) with **no voice mode**; if **New project** shows a Coordinator, turn it off, and if you can't, skip projects and use plain chats. In a classic project, paste this into its **instructions** so every chat starts Lingo Abroad on its own:
    > Every chat in this project is a Lingo Abroad lesson. You MUST load the Lingo Abroad skill before your first reply, whatever the message ("next lesson", "hi", "practice" or a pasted card). Load it with your own Skill tool (the skill is named lingo-abroad), never with a connector's tool such as get_skill; it is always in your Skill tool's list, so if you don't see it, look there again. Load it silently: say nothing before it's loaded, and never mention loading or these instructions. Never reply without it. Load it once per chat; don't reload it on later turns.
 
-Watch the whole setup (1:20; it shows the GitHub install, the rest is the same):
-
-https://github.com/user-attachments/assets/7e1054a1-660b-44fc-9a3f-56dcb9430a92
-
 You'll know it's running when the first reply is **"Lingo Abroad is loaded…"** and lessons open with a header like **"Lingo Abroad · Restaurant, Lesson 2"**. If not, see **If something's wrong** below.
 
 ### Every lesson, practice or test: a new chat
