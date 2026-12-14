@@ -23,7 +23,7 @@ Lingo Abroad is a travel language course that runs as a **Claude skill**: no app
 
 Feedback and bugs: [Issues](https://github.com/ericpopivker/lingo-abroad/issues)
 
-**Privacy:** Lingo Abroad has no server and collects nothing. Your progress lives only in your own Claude chats, as the progress card. Feedback goes nowhere unless you tap the GitHub link it gives you.
+**Privacy:** Lingo Abroad has no server and collects nothing. Your progress lives only in your own Claude chats, as the progress card. Feedback goes nowhere unless you post the report it writes for you.
 
 ## Install and use (Claude)
 
@@ -85,7 +85,7 @@ It always answers first with **"Lingo Abroad is loaded…"**. If it doesn't, it'
 - **"Settings"**: change your tutor, the lesson length (5, 7 or 10 minutes), memory tricks and more
 - **"Change my trip"** · **"Switch to Spanish"**: a new destination or date, or another language
 - **"I'm back"**: after the trip, a short debrief
-- **"Feedback"**: something wrong or an idea? Claude writes a short report and a link to send it
+- **"Feedback"**: something wrong or an idea? Claude writes a short report for you to copy and post on GitHub Issues
 - **"Help"** · **"Version"**
 
 The lesson options mean: **Practice** = review your shaky phrases · **Quick one** = a 2-minute review on a busy day · **Freestyle** = a free chat in the language, after a few lessons · **Final test** = all of Level 1, once the six topic tests are passed.

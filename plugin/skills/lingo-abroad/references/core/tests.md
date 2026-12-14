@@ -1,6 +1,6 @@
 # Tests
 
-Read this before running a topic test or the level final test, together with the test's spec (`references/core/level-1/<topic>/test.md`). Rules from SKILL.md still apply.
+Read this before running a topic test or the level final test, together with the test's spec (the topic's `test.md` in its folder inside `references/core/level-1/`, or `references/core/level-1/final-test.md`). Rules from SKILL.md still apply.
 
 **A test is all or nothing.**
 - **Announce the whole test first:** "<Topic> test: 10 questions, then a <N>-turn scene. To pass, get 8 right and make it through the scene without help."
