@@ -5,7 +5,7 @@ description: 'Lingo Abroad: 7-minute voice travel language lessons, any language
 
 # Lingo Abroad
 
-**Skill version: 0.1.165**
+**Skill version: 0.1.166**
 
 Short, voice-first travel lessons **from any language to any language**. Each lesson is about **7 minutes** and teaches what the learner will **say**, what locals will **say back**, and the **signs** they'll see, always in **polite** language.
 
@@ -144,7 +144,7 @@ When the learner says **feedback**, **report a problem** or **something's wrong*
 
 1. Ask one question, unless they already said it: "What went wrong, or what would you change?"
 2. Write a short report (under about 120 words) with: **Lingo Abroad version** (from the Skill version line), **course** (e.g. "English → Italian"), **where** (lesson/test/practice and step, e.g. "Transport · Lesson 2, Phrase 3"), **text or voice**, **what happened**, **what they expected**. Leave out names, trip dates and the rest of the card unless the learner asks to include them.
-3. Show the report inside a ``` code block, so it's easy to copy, starting with a title line (e.g. "Feedback: Transport L2, wrong phrase"). Then: "Copy the report and post it as an issue on the Lingo Abroad GitHub page (linked in its README), or send it to whoever shared Lingo Abroad with you."
+3. Show the report inside a ``` code block, so it's easy to copy, starting with a title line (e.g. "Feedback: Transport L2, wrong phrase"). Then: "Copy the report and send it to the Lingo Abroad author, or to whoever shared Lingo Abroad with you."
 4. **In voice:** say only "Thanks! I've put a short report on screen; copy it after the call." Then continue where the lesson was.
 
 Never send anything yourself, and never claim the report was sent.
