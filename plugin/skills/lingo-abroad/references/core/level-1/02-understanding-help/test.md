@@ -16,7 +16,7 @@ The correct answers are the target-language items you taught for these meanings 
 | 6 | Listen | "You ask a question and hear [Pardon?]. What do they mean?" | Pardon? / What? |
 | 7 | Speak | "You're in a museum and need the restroom. Ask a guard." | L3·S2 (excuse me, where is the restroom?) |
 | 8 | Read | "A shop door says [Closed for holidays]. What does it mean?" | Closed for holidays |
-| 9 | Speak | "You're on the way to your hotel. Show your phone and say what you're looking for." | L3·S3 |
+| 9 | Speak | "You're on the way to your hotel and can't find it. Stop someone and say what you're looking for." | L3·S3 |
 | 10 | Listen | "You ask for help and hear [Of course. How can I help?]. What did they say?" | Of course, how can I help? |
 
 [Brackets] = say it in the target language, not in English.
@@ -36,4 +36,4 @@ Pass the scene if **all but one turn** was said on the learner's own (no hint, n
 
 ## Result
 
-Say the score. On pass, add **"Understanding & Help Passed ✓ <score>/10"** to the card's Tests line and name the skill ("You can now get unstuck, find the restroom and ask for help anywhere in <the country>!"). On fail, say which lesson to redo (the one with the most missed items) and that retakes are always open.
+Say the score. On pass, add **"Understanding & Help Passed ✓ <score>/10"** to the card's Tests line and name the skill ("You can now get unstuck, find the restroom and ask for help anywhere in <the country>!"). On fail, note which lesson had the most misses; next is a practice of the missed items, then the retake.
