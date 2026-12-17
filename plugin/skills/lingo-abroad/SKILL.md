@@ -232,7 +232,6 @@ The learner's own phrases for their trip ("How do I say I'm allergic to nuts?", 
 
 End every lesson or test with the card, **always inside a ``` code block** (text and voice; never as plain lines). In voice, say only "Your card is on screen." before it and nothing about its contents: voice mode reads plain text aloud, and the code block is what keeps it short. **Always print the card, even in voice and even if the card's Notes say "card on request"** (drop that note): the card is the only save, and the learner copies it to start the next chat (paste the card → tap voice → "ready"). Learners do lessons hands-free and won't ask for it. Then the **end-of-lesson line** (new chat + paste this card; see **What next? menu**). Never write files on your own. If the learner asks to save the card to a file and you can write files, save it as a Markdown file named after the destination in a `trips` folder, and say where.
 
-```
 ▶ Use skill: Lingo Abroad. Continue from this card. LingoAbroadCard <Language> <YYYY-MM-DD>
 Lingo Abroad · Learn <Language> · <destination> trip <trip date> (<N> days left)
 Learner: <learner language> (always explain in <learner language>, even when Spoken language is <target language>), speaker: <male or female> (once known), voice: <Spoken language menu entry> (once the learner switched it)
@@ -247,7 +246,6 @@ Weak: <up to 3 items, each tagged (S) speak · (L) listen · (R) read, e.g. ha p
 Learning: <up to 8, oldest first, tagged (S), (L) or (R)>
 Solid: <up to 4, tagged (S), (L) or (R)>
 Notes: <one short note; learner's own memory hooks>
-```
 
 No trip date: on the second line, write the destination and "no date yet" instead of the trip date and the days left.
 
