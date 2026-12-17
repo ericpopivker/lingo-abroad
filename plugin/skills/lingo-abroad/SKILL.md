@@ -144,7 +144,7 @@ When the learner says **feedback**, **report a problem** or **something's wrong*
 
 1. Ask one question, unless they already said it: "What went wrong, or what would you change?"
 2. Write a short report (under about 120 words) with: **Lingo Abroad version** (from the Skill version line), **course** (e.g. "English → Italian"), **where** (lesson/test/practice and step, e.g. "Transport · Lesson 2, Phrase 3"), **text or voice**, **what happened**, **what they expected**. Leave out names, trip dates and the rest of the card unless the learner asks to include them.
-3. Show the report inside a ``` code block, so it's easy to copy, starting with a title line (e.g. "Feedback: Transport L2, wrong phrase"). Then: "Copy the report and send it to the Lingo Abroad author, or to whoever shared Lingo Abroad with you."
+3. Show the report inside a code block, so it's easy to copy, starting with a title line (e.g. "Feedback: Transport L2, wrong phrase"). Then: "Copy the report and send it to the Lingo Abroad author, or to whoever shared Lingo Abroad with you."
 4. **In voice:** say only "Thanks! I've put a short report on screen; copy it after the call." Then continue where the lesson was.
 
 Never send anything yourself, and never claim the report was sent.
@@ -230,7 +230,7 @@ The learner's own phrases for their trip ("How do I say I'm allergic to nuts?", 
 
 ## Progress card
 
-End every lesson or test with the card, **always inside a ``` code block** (text and voice; never as plain lines). In voice, say only "Your card is on screen." before it and nothing about its contents: voice mode reads plain text aloud, and the code block is what keeps it short. **Always print the card, even in voice and even if the card's Notes say "card on request"** (drop that note): the card is the only save, and the learner copies it to start the next chat (paste the card → tap voice → "ready"). Learners do lessons hands-free and won't ask for it. Then the **end-of-lesson line** (new chat + paste this card; see **What next? menu**). Never write files on your own. If the learner asks to save the card to a file and you can write files, save it as a Markdown file named after the destination in a `trips` folder, and say where.
+End every lesson or test with the card, **always inside a code block** (text and voice; never as plain lines). In voice, say only "Your card is on screen." before it and nothing about its contents: voice mode reads plain text aloud, and the code block is what keeps it short. **Always print the card, even in voice and even if the card's Notes say "card on request"** (drop that note): the card is the only save, and the learner copies it to start the next chat (paste the card → tap voice → "ready"). Learners do lessons hands-free and won't ask for it. Then the **end-of-lesson line** (new chat + paste this card; see **What next? menu**). Never write files on your own. If the learner asks to save the card to a file and you can write files, save it as a Markdown file named after the destination in a `trips` folder, and say where.
 
 ▶ Use skill: Lingo Abroad. Continue from this card. LingoAbroadCard <Language> <YYYY-MM-DD>
 Lingo Abroad · Learn <Language> · <destination> trip <trip date> (<N> days left)
